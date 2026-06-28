@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,macro_recall,auc_ovr_macro
+XGBoost (Recall optimized),0.68162100456621,0.6221137576029517,0.6164964513834384,0.8301414204498029

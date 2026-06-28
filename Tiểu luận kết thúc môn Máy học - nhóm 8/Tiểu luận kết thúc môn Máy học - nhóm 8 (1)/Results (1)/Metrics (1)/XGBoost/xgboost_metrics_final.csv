@@ -1,0 +1,2 @@
+model,accuracy,macro_f1,macro_recall,auc_ovr_macro,best_threshold_class1
+XGBoost (Optuna → GridSearch → sample_weight → threshold),0.6511415525114155,0.6364650705570231,0.6385146034725229,0.8280040582064935,-0.020000000000000004
